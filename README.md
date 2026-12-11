@@ -2,7 +2,7 @@
 
 A structured open-source collection of zero-error **2D** and **3D** Python game starter templates across **Open World**, **Simulator**, and **Role-Playing** genres.
 
-Founded and maintained by **Anvil Duo** ([Emmanuel Mabheure & Hazel Njanje](https://vercel.app)).
+Founded and maintained by **VEMZ** ([Emmanuel Mabheure & Hazel Njanje](https://vercel.app)).
 
 ---
 
